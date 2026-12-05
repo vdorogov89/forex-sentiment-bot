@@ -58,6 +58,7 @@ SYMBOL_MAP = {
     "GOOGL": "#GOOGL",
     "MSTR": "#MSTR",
     "AMZN": "#AMZN",
+    "TSLA": "#TSLA",
     "LCO": "#LCO",
     "GBPUSD": "GBPUSDrfd",
 }

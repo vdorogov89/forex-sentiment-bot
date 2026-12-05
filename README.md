@@ -107,7 +107,7 @@ Workflow сам коммитит этот файл обратно в репоз�
    откомпилировать, запустить на любом графике. Выгружает минутные бары
    инструментов из `InpSymbols` в `Terminal\Common\Files\bars_<символ>.csv`.
    Символы брокера (AlfaForex): `XAUUSDrfd`, `EURUSDrfd`, `USDCHFrfd`,
-   `GBPUSDrfd`, `#NDX`, `#AVGO`, `#MSTR`, `#GOOGL`, `#AMZN`, `#LCO`.
+   `GBPUSDrfd`, `#NDX`, `#AVGO`, `#MSTR`, `#GOOGL`, `#AMZN`, `#LCO`, `#TSLA`.
 2. `mae_mfe.py`: для каждой сделки журнала считает MAE/MFE (в R и в %) по
    баровым файлам и режим рынка на входе. Запуск:
    `python mae_mfe.py --journal "<CSV-ссылка или файл>"`.
